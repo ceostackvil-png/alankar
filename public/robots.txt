@@ -1,0 +1,15 @@
+# Robots.txt for Alankar Furniture
+# Allow all search engines to crawl the site
+
+User-agent: *
+Allow: /
+
+# Disallow admin or private paths (if any)
+# Disallow: /admin/
+
+# Sitemap location
+Sitemap: https://alankarfurniture.com/sitemap.xml
+
+# Crawl-delay for polite crawling
+Crawl-delay: 1
+
